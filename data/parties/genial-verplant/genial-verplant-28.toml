@@ -1,0 +1,17 @@
+slug = "genial-verplant-28"
+title = "genial verpLANt #34"
+series_slug = "genial-verplant"
+organizer_entity = "total verpLANt e.V."
+start_on = 2025-10-17
+end_on = 2025-10-19
+seats = 240
+
+[location]
+name = "Großsporthalle der Stadt Brake"
+country_code = "de"
+city = "Brake"
+postal_code = "26919"
+street = "Philosophenweg 8"
+
+[links.website]
+url = "https://total-verplant.de/turnier/?event_id=28&type=full"
